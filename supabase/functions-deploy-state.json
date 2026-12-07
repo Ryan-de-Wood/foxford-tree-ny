@@ -1,0 +1,45 @@
+{
+  "projectId": "72206266",
+  "functions": {
+    "admin-settings": {
+      "hasChanged": false,
+      "hash": "7e4603ebb47b6f6fa15a840c5ccdeb013538ec2236918bf3b264947c625407b655a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "admin-stats": {
+      "hasChanged": false,
+      "hash": "62971c674f3f6f22a602efdf12f0ccaf9a57863cf141f043ec5d38586f36138d55a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "admin-wishes": {
+      "hasChanged": false,
+      "hash": "dd0d8b3c19ee80a505079566bfe719ff471b4e95e8fea34ad8c3223f2024148f55a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "campaign-status": {
+      "hasChanged": false,
+      "hash": "727af9034561b256e2c91332bfdc229fabfd022599656596fdc56329845aa90e55a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "create-wish": {
+      "hasChanged": false,
+      "hash": "2456f56c39246279de5815aa28da24d9159ef860223a2744eef56de2ff9cde8f55a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "moderate-wish": {
+      "hasChanged": false,
+      "hash": "f7e8b678b8bce884d84ea446df5341d2da30d3e10d85c1cbbf6eab6cf1440cd555a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "my-wish": {
+      "hasChanged": false,
+      "hash": "eabb2d675af4f0d3a31ffb1e8946152cd256d285cc56fa37b51e9b0168b1231055a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "public-wishes": {
+      "hasChanged": false,
+      "hash": "ffce2e90a482b0a2de72df0444e3f45a7ff7b3265e04e8719d1617ce96df606655a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "telegram-auth": {
+      "hasChanged": false,
+      "hash": "df8e415ccdd46de58cfdac33c81f78de9fb474e6f7709843ac3911c6e207c06c55a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    },
+    "update-wish": {
+      "hasChanged": false,
+      "hash": "79c69f0129685b6ea70dbaae721bd86688dc75f2669c08f10668bcb453afb29755a5dfe4efa1391c9506defe125c225adc6b3fda0a98e5d7b6ca036892fe7d0d"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+[functions.telegram-auth]
+verify_jwt = false
+entrypoint = "./functions/telegram-auth/index.ts"
+
+[functions.campaign-status]
+verify_jwt = false
+entrypoint = "./functions/campaign-status/index.ts"
+
+[functions.public-wishes]
+verify_jwt = false
+entrypoint = "./functions/public-wishes/index.ts"
+
+[functions.my-wish]
+verify_jwt = false
+entrypoint = "./functions/my-wish/index.ts"
+
+[functions.create-wish]
+verify_jwt = false
+entrypoint = "./functions/create-wish/index.ts"
+
+[functions.update-wish]
+verify_jwt = false
+entrypoint = "./functions/update-wish/index.ts"
+
+[functions.moderate-wish]
+verify_jwt = false
+entrypoint = "./functions/moderate-wish/index.ts"
+
+[functions.admin-wishes]
+verify_jwt = false
+entrypoint = "./functions/admin-wishes/index.ts"
+
+[functions.admin-stats]
+verify_jwt = false
+entrypoint = "./functions/admin-stats/index.ts"
+
+[functions.admin-settings]
+verify_jwt = false
+entrypoint = "./functions/admin-settings/index.ts"
