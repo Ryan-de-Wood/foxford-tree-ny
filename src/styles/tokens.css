@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'Circe';
+  src: url('../../Circe-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circe';
+  src: url('../../Circe-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Circe';
+  src: url('../../Circe-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TT Foxford';
+  src: url('../../TT_Foxford_ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-bg: #c9eaff;
+  --color-surface: #ffffff;
+  --color-surface-muted: #edf8ff;
+
+  --color-forest: #25262e;
+  --color-forest-dark: #17181d;
+  --color-pine: #70c3f3;
+
+  --color-red: #ff7900;
+  --color-red-dark: #e46100;
+
+  --color-gold: #ffb000;
+  --color-gold-light: #ffe3a4;
+
+  --color-snow: #ffffff;
+  --color-ice: #9bd9ff;
+
+  --color-text: #25262e;
+  --color-text-muted: #646872;
+  --color-border: rgba(37, 38, 46, 0.14);
+
+  --shadow-sm: 0 4px 14px rgba(44, 93, 125, 0.08);
+  --shadow-md: 0 8px 24px rgba(44, 93, 125, 0.12);
+  --shadow-lg: 0 16px 40px rgba(44, 93, 125, 0.18);
+  --shadow-warm: 0 8px 20px rgba(255, 121, 0, 0.22);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --font-display: 'TT Foxford', 'Circe', system-ui, sans-serif;
+  --font-body: 'Circe', system-ui, sans-serif;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  --max-width: 480px;
+
+  --z-nav: 100;
+  --z-sheet: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+
+  --transition-fast: 150ms ease;
+  --transition: 250ms ease;
+  --transition-slow: 400ms ease;
+}
